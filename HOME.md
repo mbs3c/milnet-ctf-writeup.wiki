@@ -14,7 +14,7 @@ At this point I've taken a few moments to look for any quick wins (without antip
 
 Cool. It looks like 'info.php' exists and contains the output from phpinfo() which will give us lots of information about the target. The RFI is a false positive.
 
-Take not that this is running PHP Version 7.0.4-7ubuntu2. I also noticed that the OPcache engine seemed to be enabled which may allow for exploitation ([see the following article](https://blog.gosecure.ca/2016/04/27/binary-webshell-through-opcache-in-php-7/)). After poking around at this for a while, I decided to go back and take a look at the webpage, specifically looking at what requests are made as the site is navigated. Tamper Data is a great Firefox plugin for this activity.
+Take note that this is running PHP Version 7.0.4-7ubuntu2. I also noticed that the OPcache engine seemed to be enabled which may allow for exploitation ([see the following article](https://blog.gosecure.ca/2016/04/27/binary-webshell-through-opcache-in-php-7/)). After poking around at this for a while, I decided to go back and take a look at the webpage, specifically looking at what requests are made as the site is navigated. Tamper Data is a great Firefox plugin for this activity.
 
 Take a peek at the following POST request in Tamper Data:
 
