@@ -1,7 +1,2 @@
-ooo        ooooo ooooo ooooo        ooooo      ooo oooooooooooo ooooooooooooo 
-`88.       .888' `888' `888'        `888b.     `8' `888'     `8 8'   888   `8 
- 888b     d'888   888   888          8 `88b.    8   888              888      
- 8 Y88. .P  888   888   888          8   `88b.  8   888oooo8         888      
- 8  `888'   888   888   888          8     `88b.8   888    "         888      
- 8    Y     888   888   888       o  8       `888   888       o      888      
-o8o        o888o o888o o888ooooood8 o8o        `8  o888ooooood8     o888o  
+###Scanning and Enumeration###
+From the very beginning, let’s enumerate all of the open ports to see what we’re dealing with. I like to run unicornscan on the full 1-65535 range for both UDP and TCP, then pass those ports to Nmap for a more thorough look – i.e. service enumeration.
