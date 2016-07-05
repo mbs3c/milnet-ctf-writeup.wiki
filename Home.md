@@ -41,7 +41,7 @@ Next I've setup a listener, setup a PHP reverse shell ([Pentest Monkey's handy P
 ![](https://raw.githubusercontent.com/mbs3c/milnet-ctf-writeup/master/reverse-shell.png)
 
 Now that we're in, let's start enumerating all the things. Remember: Enumerate, Enumerate, Enumerate.
-Oh, did I mention happen to mention 'Enumerate'?
+Oh, did I happen to mention 'Enumerate'?
 
 After taking a look at services, versions, networking, etc, I happened upon a nice text file that I've seen before. Could this be a rabbit hole meant to prolong my search?!
 
