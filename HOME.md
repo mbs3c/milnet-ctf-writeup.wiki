@@ -57,7 +57,7 @@ And the contents reveal:
 
 So it wasn't a rabbit hole and in fact seems to be exploitable as the /var/www/html directory is writeable by the www-data user (our current user context)
 
-Let's setup exploitation of this dangerous wildcard:
+Let's setup exploitation of this dangerous [wildcard](https://www.defensecode.com/public/DefenseCode_Unix_WildCards_Gone_Wild.txt):
 
 ![](https://raw.githubusercontent.com/mbs3c/milnet-ctf-writeup/master/tar-setup.png)
 
