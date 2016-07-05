@@ -70,3 +70,5 @@ Now we wait for <= 1 minute:
 
 ## BAM!
 ...until next time.
+
+![](https://raw.githubusercontent.com/mbs3c/milnet-ctf-writeup/master/credits.png)
